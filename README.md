@@ -4,8 +4,7 @@
 ### [The univariate case is included in `astsa` as `SV.mcmc`](https://github.com/nickpoison/astsa/blob/master/README.md)
 ---
 
-<br/><br/>
-<br/><br/>
+
 
  R Code to accompany the Sept 2020 and final version of
 
