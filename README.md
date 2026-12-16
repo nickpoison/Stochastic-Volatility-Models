@@ -1,7 +1,7 @@
 # Stochastic-Volatility-Models
 
 ---
-## [The univariate case is included in `astsa` as `SV.mcmc`](https://github.com/nickpoison/astsa/blob/master/README.md)
+### [The univariate case is included in `astsa` as `SV.mcmc`](https://github.com/nickpoison/astsa/blob/master/README.md)
 ---
 
 <br/><br/>
